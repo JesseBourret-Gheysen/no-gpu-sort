@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=no-gpu-sort
+GenericName=Image Sorter
+Comment=Sort a folder's images into subfolders with single keystrokes
+Exec=@BIN@ %f
+Icon=image-x-generic
+Terminal=false
+Categories=Graphics;Viewer;
+MimeType=image/jpeg;image/png;image/gif;image/webp;image/bmp;image/tiff;image/heic;image/heif;image/avif;image/jxl;image/svg+xml;image/x-icon;image/x-portable-anymap;image/x-tga;inode/directory;
+StartupNotify=true

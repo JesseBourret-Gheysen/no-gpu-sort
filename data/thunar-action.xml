@@ -1,0 +1,13 @@
+<action>
+	<icon>image-x-generic</icon>
+	<name>Sort images here (no-gpu-sort)</name>
+	<submenu></submenu>
+	<unique-id>no-gpu-sort-action</unique-id>
+	<command>@BIN@ %f</command>
+	<description>Sort this folder's images with the keyboard</description>
+	<range>1</range>
+	<patterns>*</patterns>
+	<startup-notify/>
+	<directories/>
+	<image-files/>
+</action>

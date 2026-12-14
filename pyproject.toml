@@ -1,0 +1,9 @@
+[project]
+name = "no-gpu-sort"
+version = "0.1.0"
+description = "Keyboard-driven image sorter for Linux (GTK3, CPU rendering)"
+requires-python = ">=3.10"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
